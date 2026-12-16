@@ -222,6 +222,12 @@ html[data-theme="dark"] {
   color: var(--pub-positive-text);
 }
 
+.publication-pill.is-accepted {
+  border-color: var(--pub-positive-border);
+  color: var(--pub-positive-text);
+  border-style: dashed;
+}
+
 .publication-pill.is-inreview {
   border-color: var(--pub-warning-border);
   color: var(--pub-warning-text);

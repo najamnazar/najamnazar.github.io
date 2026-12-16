@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Grants & Funding"
+description: "Research funding awarded to and proposed by Najam Nazar, including a Monash internal research grant and a University of Melbourne Research Impetus Grant."
 permalink: /grants/
 author_profile: true
 ---
@@ -9,7 +10,7 @@ author_profile: true
 
 <div class="about-page">
   <section class="about-hero">
-    <p>Research funding secured and under review, spanning internal Monash schemes and industry-funded collaboration.</p>
+    <p>Research funding awarded from university schemes, and an industry research proposal under review.</p>
   </section>
 
   <hr class="section-divider" />
@@ -21,7 +22,7 @@ author_profile: true
     <div class="experience-grid">
       <article class="experience-card">
         <h4>VulGuard-Agent</h4>
-        <p class="timeline-meta">Amazon-funded research grant · USD 80,000 · Submitted 2026, under review</p>
+        <p class="timeline-meta">Amazon Research Awards proposal · USD 80,000 · Submitted 2026, under review</p>
         <ul>
           <li>Role: Co-Principal Investigator</li>
         </ul>

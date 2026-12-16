@@ -1,10 +1,10 @@
 ---
 title: "DPS: Design Pattern Summarisation Using Code Features"
 collection: talks
-type: "Journal first talk"
+type: "Journal-first talk"
 permalink: /talks/icpc-2026-journal-first
 venue: "ICPC 2026"
-date: 2026-04-01
+date: 2026-04-13
 location: "Rio de Janeiro, Brazil"
 ---
 

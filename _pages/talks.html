@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Talks"
+description: "Conference and invited talks by Najam Nazar, including journal-first presentations at ICPC and ICSME."
 permalink: /talks/
 author_profile: true
 ---
@@ -24,7 +25,7 @@ author_profile: true
 <div class="talks-page">
   <section class="talks-hero">
     <div class="hero-content">
-      <p>This page showcases invited talks, lightning sessions, and conference presentations that connect my research with developer, academic, and industry communities.</p>
+      <p>This page lists invited talks, lightning talks and conference presentations that connect my research with developer, academic, and industry communities.</p>
       <div class="hero-stats">
         <div class="stat-card">
           <span class="stat-label">Talks delivered</span>
@@ -50,10 +51,6 @@ author_profile: true
       <header class="feed-header">
         <div>
           <h2>Upcoming</h2>
-          <p>Fresh appearances and accepted talks that are queued next.</p>
-        </div>
-        <div class="feed-meta">
-          <span>{% if upcoming_count > 0 %}{{ upcoming_count }} scheduled{% else %}none scheduled{% endif %}</span>
         </div>
       </header>
 
@@ -94,7 +91,7 @@ author_profile: true
         <article class="talk-card" data-talk-year="{{ talk.date | date: '%Y' }}">
           <div class="talk-card-body">
             <div class="talk-card-meta">
-              <span>{{ talk.date | date: '%B %d, %Y' }}</span>
+              <span>{{ talk.date | date: '%-d %B %Y' }}</span>
               {% if talk.type %}
                 <span>{{ talk.type }}</span>
               {% endif %}

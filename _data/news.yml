@@ -1,0 +1,21 @@
+# Homepage "News & updates". Newest first: add new items at the top.
+# The homepage shows 5 per page and adds page buttons when there are more.
+# `text` is HTML: use <em> for titles and <strong> for venues.
+
+- date: "Oct 2026"
+  text: "Presented <em>Deterministic vs. Probabilistic Summarisation of Software Artefacts</em> at the <strong>SSC Seminar</strong> <em>Meet Our Monash Suzhou Colleagues</em>, Monash University."
+
+- date: "Oct 2026"
+  text: "Presented <em>Software Product Line Engineering: Adoption, Tooling and AI Era Challenges</em> at <strong>AICT 2026</strong>, Baku, Azerbaijan."
+
+- date: "Apr 2026"
+  text: "Presented a journal-first talk on design pattern summarisation at <strong>ICPC 2026</strong>, Rio de Janeiro."
+
+- date: "Dec 2025"
+  text: "<em>DPS: Design pattern summarisation using code features</em> published online in <strong>Empirical Software Engineering</strong> (vol. 31, 2026)."
+
+- date: "2025"
+  text: "Awarded a three-year Monash internal research grant (2025–2028) worth AUD 45,000."
+
+- date: "2024"
+  text: "Awarded the University of Melbourne <strong>Research Impetus Grant</strong> worth AUD 19,000."

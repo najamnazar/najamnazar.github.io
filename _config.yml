@@ -109,7 +109,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -143,9 +143,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google-analytics-4"
+  provider               : false # set to "google-analytics-4" once a real Measurement ID is added below
   google:
-    tracking_id          : "G-XXXXXXXXXX" # TODO: replace with your GA4 Measurement ID from analytics.google.com
+    tracking_id          : # GA4 Measurement ID (G-...) from analytics.google.com
 
 
 # Reading Files
@@ -154,6 +154,11 @@ include:
   - _pages
   - files
 exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - markdown_generator
+  - talkmap.py
+  - talkmap.ipynb
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
@@ -206,15 +211,6 @@ kramdown:
 
 # Collections
 collections:
-  teaching:
-    output: true
-    permalink: /:collection/:path/
-  publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
-    output: true
-    permalink: /:collection/:path/
   talks:
     output: true
     permalink: /:collection/:path/

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Professional Service"
+description: "Professional service by Najam Nazar: program committees for ICSE, FSE, ICSME and APSEC, and reviewing for leading software engineering journals."
 permalink: /service/
 author_profile: true
 ---
@@ -11,7 +12,7 @@ author_profile: true
 
 <div class="service-page">
   <section class="service-hero">
-    <p>Active engagement in the software engineering research community through peer review, program committees, and professional organisations.</p>
+    <p>Active engagement in the software engineering research community through peer review, program committees and professional organisations.</p>
   </section>
 
   <section class="service-section">
@@ -33,7 +34,7 @@ author_profile: true
   </section>
 
   <section class="service-section">
-    <h2>Conference Organization</h2>
+    <h2>Conference Organisation</h2>
     
     <h3>Program Committee Member</h3>
     <ul class="service-list">
@@ -84,49 +85,3 @@ author_profile: true
     </ul>
   </section>
 </div>
-
-<!-- ### Conference Chair Roles
-* **Conference Name 2024** - Publicity Chair
-* **Conference Name 2023** - Web Chair
-* Add your chair roles here
-
-### Session Chair
-* **Conference Name 2024** - Session: Software Testing
-* Add your session chair roles here -->
-
-<!--
-### Editorial Board
-* **Journal Name** - Associate Editor (2024-Present)
-* Add your editorial roles here -->
-
-<!-- ## Workshop Organization
-
-### Workshop Organizer
-* **Workshop Name at Conference 2024** - Co-organizer
-* Add your workshop organization roles here
-
----
-
-## Community Service
-
-### Professional Organizations
-* **Organization Name** - Member (2020-Present)
-* **Organization Name** - Committee Member (2023-Present)
-* Add your professional organization involvement here
-
-### Outreach & Mentoring
-* **Program Name** - Mentor (2024-Present)
-* **Initiative Name** - Volunteer (2023-Present)
-* Add your outreach and mentoring activities here
-
----
-
-## University Service
-
-### Department Committees
-* **Committee Name** - Member (2024-Present)
-* Add your department service here
-
-### Student Advising
-* **Role** - Graduate Student Mentor (2023-Present)
-* Add your advising roles here -->

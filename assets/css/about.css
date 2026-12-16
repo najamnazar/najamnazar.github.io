@@ -184,6 +184,48 @@ html[data-theme="dark"] {
   color: var(--about-accent-color);
 }
 
+.news-list li[hidden],
+.news-pagination[hidden] {
+  display: none;
+}
+
+.news-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.news-page-btn {
+  min-width: 2.25rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--about-border-color);
+  border-radius: 999px;
+  background: var(--about-surface-color);
+  color: var(--about-text-color);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.news-page-btn:hover:not(:disabled),
+.news-page-btn:focus-visible {
+  border-color: var(--about-accent-color);
+  color: var(--about-accent-color);
+}
+
+.news-page-btn[aria-current="page"] {
+  background: var(--about-accent-color);
+  border-color: var(--about-accent-color);
+  color: #fff;
+}
+
+.news-page-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
 @media (max-width: 640px) {
   .about-hero {
     padding: 1.5rem;

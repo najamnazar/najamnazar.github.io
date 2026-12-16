@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Research"
+description: "Research by Najam Nazar in empirical software engineering, mining software repositories, AI4SE and SE4AI, including open-source tools for design pattern detection and summarisation."
 permalink: /research/
 author_profile: true
 ---
@@ -12,7 +13,11 @@ author_profile: true
     <p>I have very broad interests in Software Engineering and Artificial Intelligence but in particular focus on Empirical Software Engineering, Mining Software Repositories, AI4SE and SE4AI.</p>
     <div class="hero-highlights">
       <div class="highlight-card">
-        <span class="highlight-label">Research tools</span>
+        <span class="highlight-label">Open-source tools</span>
+        <span class="highlight-value">3</span>
+      </div>
+      <div class="highlight-card">
+        <span class="highlight-label">Research projects</span>
         <span class="highlight-value">5</span>
       </div>
       <div class="highlight-card">
@@ -21,7 +26,7 @@ author_profile: true
       </div>
       <div class="highlight-card">
         <span class="highlight-label">Years of focus</span>
-        <span class="highlight-value">2016-2025</span>
+        <span class="highlight-value">2016–present</span>
       </div>
     </div>
   </section>
@@ -36,19 +41,19 @@ author_profile: true
     <div class="areas-grid">
       <article class="area-card">
         <h3>Trustworthy AI4SE agents</h3>
-        <p>Moving from LLM-assisted code recommendation to autonomous coding and security agents whose outputs can be verified and repaired automatically — the direction underpinning the VulGuard-Agent proposal. Targets ARC Discovery/Linkage and industry co-funding (e.g. cloud/security partners).</p>
+        <p>Moving from LLM-assisted code recommendation to autonomous coding and security agents whose outputs can be verified and repaired automatically — the direction underpinning the VulGuard-Agent proposal. Targets ARC funding, including the new schemes being phased in from 2027, and industry co-funding (e.g. cloud and security partners).</p>
       </article>
       <article class="area-card">
         <h3>Design pattern &amp; architecture intelligence</h3>
-        <p>Extending feature-based and LLM-based pattern detection/summarisation into full architecture-recovery tooling, so teams can inventory reuse and technical debt at scale. Builds on the CodeLabeller/CFS/PRST line of work, targeting Discovery Early Career and industry-linkage schemes.</p>
+        <p>Extending feature-based and LLM-based pattern detection/summarisation into full architecture-recovery tooling, so teams can inventory reuse and technical debt at scale. Builds on the CodeLabeller/CFS/PRST line of work, targeting early-career fellowship and industry-linkage schemes.</p>
       </article>
       <article class="area-card">
         <h3>Empirical methods for AI-assisted development</h3>
-        <p>Rigorous, replication-ready studies of how AI coding assistants change developer behaviour, code quality and maintainability — mixed-methods work suited to ARC Discovery and international collaboration grants.</p>
+        <p>Rigorous, replication-ready studies of how AI coding assistants change developer behaviour, code quality and maintainability — mixed-methods work suited to national competitive grants and international collaboration funding.</p>
       </article>
       <article class="area-card">
         <h3>AI4SE in computing education</h3>
-        <p>Translating AI4SE and MSR findings into curriculum and assessment design, connecting the research programme to the teaching and curriculum-review work already underway. A natural fit for OLT/teaching-innovation grants alongside the research-council schemes above.</p>
+        <p>Translating AI4SE and MSR findings into curriculum and assessment design, connecting the research programme to the teaching and curriculum-review work already underway. A natural fit for learning-and-teaching innovation grants alongside the research funding schemes above.</p>
       </article>
     </div>
   </section>
@@ -94,13 +99,13 @@ author_profile: true
     <div class="project-group">
       <h3 class="group-title">Ongoing projects</h3>
       <div class="project-grid">
-        <article class="project-card" data-areas="ai4se empirical-se" data-status="ongoing">
+        <article class="project-card" data-areas="ai4se empirical-se msr" data-status="ongoing">
           <div class="project-meta">Since 2025</div>
           <h4 class="project-title">Design Pattern Identification and Summarisation</h4>
           <p class="project-summary">A feature-based and LLM-based design pattern summarisation system that parses Java systems with JavaParser, produces JSON knowledge graphs and turns them into readable English generated narratives.</p>
           <ul class="project-points">
             <li>Captures both the structural context and usage intent for every detected pattern.</li>
-            <li>Exports enriched JSON artifacts, enabling downstream reasoning pipelines.</li>
+            <li>Exports enriched JSON artefacts, enabling downstream reasoning pipelines.</li>
             <li>Automates summary text generation so reviewers can skim complex codebases quickly.</li>
           </ul>
           <div class="project-pills">
@@ -109,8 +114,8 @@ author_profile: true
             <span class="project-pill">MSR</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/najamnazar/designpatternsummariser" target="_blank">GitHub</a>
-            <a href="https://github.com/najamnazar/designpatternsummarisation-nlg-swum-llm" target="_blank">GitHub</a>
+            <a href="https://github.com/najamnazar/designpatternsummariser" target="_blank">GitHub (DPS)</a>
+            <a href="https://github.com/najamnazar/designpatternsummarisation-nlg-swum-llm" target="_blank">GitHub (NLG/LLM comparison)</a>
           </div>
         </article>
       </div>
@@ -129,7 +134,7 @@ author_profile: true
             <li>Feeds summaries and diagrams into the Design Pattern Summariser pipeline.</li>
           </ul>
           <div class="project-pills">
-            <span class="project-pill">Empirical SE</span>
+            <span class="project-pill">AI4SE</span>
             <span class="project-pill">MSR</span>
           </div>
           <div class="project-links">
@@ -143,12 +148,12 @@ author_profile: true
           <h4 class="project-title">CodeLabeller</h4>
           <p class="project-summary">A web-based annotation environment where researchers and practitioners label Java design pattern instances and summaries to bootstrap supervised learning datasets.</p>
           <ul class="project-points">
-            <li>Streamlines the end-to-end labeling workflow for machine-learning-ready corpora.</li>
+            <li>Streamlines the end-to-end labelling workflow for machine-learning-ready corpora.</li>
             <li>Supports collaborative review cycles so multiple experts can converge on gold data.</li>
-            <li>Exports datasets compatible with the detection and summarisation pipelines below.</li>
+            <li>Exports datasets compatible with the detection and summarisation pipelines.</li>
           </ul>
           <div class="project-pills">
-            <span class="project-pill">Empirical SE</span>
+            <span class="project-pill">SE4AI</span>
             <span class="project-pill">MSR</span>
           </div>
           <div class="project-links">
@@ -156,7 +161,7 @@ author_profile: true
           </div>
         </article>
 
-        <article class="project-card" data-areas="ai4se empirical-se" data-status="completed">
+        <article class="project-card" data-areas="ai4se empirical-se msr" data-status="completed">
           <div class="project-meta">2016-2017</div>
           <h4 class="project-title">Source Code Fragment Summarisation (CFS)</h4>
           <p class="project-summary">The first effort to blend supervised learning with crowdsourcing for summarising source code fragments harvested from Eclipse and NetBeans FAQs.</p>
@@ -166,8 +171,9 @@ author_profile: true
             <li>Makes both the corpus and feature sets openly available for replication.</li>
           </ul>
           <div class="project-pills">
-            <span class="project-pill">MSR</span>
+            <span class="project-pill">AI4SE</span>
             <span class="project-pill">Empirical SE</span>
+            <span class="project-pill">MSR</span>
           </div>
           <div class="project-links">
             <a href="http://oscar-lab.org/CFS/codeFragments.txt" target="_blank">Corpus</a>
