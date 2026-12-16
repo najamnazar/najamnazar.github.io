@@ -22,7 +22,7 @@ repository               : "najamnazar/najamnazar.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile_nn1.jpeg"
+  avatar           : "profile_nn2.jpg"
   name             : "Najam Nazar"
   pronouns         : # example: "she/her"  
   bio              : "Software Engineering researcher & educator — AI for Software Engineering, mining software repositories."
@@ -127,7 +127,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "profile_nn1.jpeg" # Open Graph/Twitter default site image
+og_image                 : "profile_nn2.jpg" # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

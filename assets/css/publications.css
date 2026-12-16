@@ -267,6 +267,8 @@ html[data-theme="dark"] {
 
 .publication-bibtex {
   flex-basis: 100%;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .publication-bibtex summary {
@@ -286,8 +288,10 @@ html[data-theme="dark"] {
   border-radius: 10px;
   font-size: 0.8rem;
   line-height: 1.4;
+  max-width: 100%;
   overflow-x: auto;
-  white-space: pre;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 640px) {
